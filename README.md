@@ -1,15 +1,24 @@
-[![wakatime](https://wakatime.com/badge/user/339d14bc-c85d-4cb8-81b2-cda9a14fabad.svg)](https://wakatime.com/@339d14bc-c85d-4cb8-81b2-cda9a14fabad)
-<!--
-**andrews-lerk/andrews-lerk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hey there! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## I'm Andrew Atmazhov — Software Developer
+
+Passionate about software engineering, clean architecture,
+and building reliable, scalable systems.
+
+### 💻 About me
+
+- Backend development
+- Clean code & software architecture
+- Performance & scalability
+- Linux enthusiast
+
+### 📫 Connect with me
+
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/andrewslerk)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lerk-inc@mail.ru)
+[![Phone](https://img.shields.io/badge/Phone-333333?style=for-the-badge&logoColor=white)](tel:+79097922370)
+
+---
+
+*Always learning. Always building.*
